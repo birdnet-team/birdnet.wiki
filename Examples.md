@@ -13,7 +13,7 @@ species_in_area = predict_species_at_location_and_time(42.5, -76.45, week=4)
 audio_path = Path("example/soundscape.wav")
 predictions = SpeciesPredictions(predict_species_within_audio_file(
   audio_path,
-  filter_species=set(species_in_area.keys())
+  species_filter=set(species_in_area.keys())
 ))
 
 # get most probable prediction at time interval 0s-3s
